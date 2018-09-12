@@ -43,4 +43,7 @@
     * [Sending Report](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Sending%20Report)
     * [User Compare](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/User%20Compare)
     * [Departments](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Departments)
-
+* [Awareness Educator](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator)
+  * [Education Components](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Education%20Components)
+  * [Education Assignment Options](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Education%20Assignment%20Options)
+  * [Reporting the training](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20the%20training)
