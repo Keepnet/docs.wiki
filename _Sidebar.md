@@ -31,3 +31,5 @@
 * [Campaign Management](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Campaign%20Management)
   * [Creating a New Campaign](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Campaign%20Management/Creating%20a%20New%20Campaign)
 * [Report Manager](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager)
+  * [Campaign Report Details](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details)
+    * [Summary](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Summary)
