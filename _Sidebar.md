@@ -30,3 +30,4 @@
     * [Adding Registry With Ldap](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group/Creating%20a%20Target%20Email%20Group/Adding%20Registry%20With%20Ldap)
 * [Campaign Management](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Campaign%20Management)
   * [Creating a New Campaign](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Campaign%20Management/Creating%20a%20New%20Campaign)
+* [Report Manager](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager)
