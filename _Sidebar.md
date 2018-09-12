@@ -41,3 +41,6 @@
     * [Phishing Reporter](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Phishing%20Reporter)
     * [No Response](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/No%20Response)
     * [Sending Report](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Sending%20Report)
+    * [User Compare](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/User%20Compare)
+    * [Departments](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Departments)
+
