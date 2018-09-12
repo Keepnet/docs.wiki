@@ -19,3 +19,8 @@
   * [Testing of SMTP Settings](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign/Testing%20of%20SMTP%20Settings)
   * [LDAP Settings](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign/LDAP%20Settings)
 
+* [Template Management](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Template%20Management)
+  * [Editing And Cloning The Existing Phishing Template](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Template%20Management/Editing%20And%20Cloning%20The%20Existing%20Phishing%20Template)
+
+
+
