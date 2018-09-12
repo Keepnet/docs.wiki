@@ -36,3 +36,6 @@
     * [Statistics](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Statistics)
     * [Opened Mail](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Opened%20Mail)
     * [Clicked Link in The Campaign Email](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Clicked%20Link%20in%20The%20Campaign%20Email)
+    * [Submitted Form](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Submitted%20Form)
+    * [Opened Attachment](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Opened%20Attachment)
+    * [Phishing Reporter](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Report%20Manager/Campaign%20Report%20Details/Phishing%20Reporter)
