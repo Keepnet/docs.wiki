@@ -11,5 +11,11 @@
 * [Phishing Simulator](https://github.com/Keepnet/docs/blob/master/Keepnet%20Labs'%20Solutions/Solutions/PHISHING%20SIMULATOR.md)
 * [Threat Intelligence](https://github.com/Keepnet/docs/blob/master/Keepnet%20Labs'%20Solutions/Solutions/THREAT%20INTELLIGENCE.md)
 
-
+**[Technical Guide](https://github.com/Keepnet/docs/tree/master/Technical%20Guide)**
+* [Support](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Support)
+* [Creating Quick Phishing Campaign](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Creating%20Quick%20Phishing%20Campaign)
+* [Before Initiating an Advanced Phishing Campaign](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign)
+  * [SMTP Settings](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign/Smtp%20Settings)
+  * [Testing of SMTP Settings](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign/Testing%20of%20SMTP%20Settings)
+  * [LDAP Settings](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Before%20Initiating%20an%20Advanced%20Phishing%20Campaign/LDAP%20Settings)
 
