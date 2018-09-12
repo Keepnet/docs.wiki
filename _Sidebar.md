@@ -21,6 +21,6 @@
 
 * [Template Management](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Template%20Management)
   * [Editing And Cloning The Existing Phishing Template](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Template%20Management/Editing%20And%20Cloning%20The%20Existing%20Phishing%20Template)
-
+  * [Previewing And Deleting The Phishing Email Template](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Template%20Management/Previewing%20And%20Deleting%20The%20Phishing%20Email%20Template#previewing-and-deleting-the-phishing-email-template)
 
 
