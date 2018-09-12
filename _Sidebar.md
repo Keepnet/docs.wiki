@@ -26,5 +26,7 @@
 * [Managing The Target Email Group](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group)
   * [Creating a Target Email Group](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group/Creating%20a%20Target%20Email%20Group)
     * [Importing The List of User Accounts From Excel File](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group/Creating%20a%20Target%20Email%20Group/Importing%20The%20List%20of%20User%20Accounts%20From%20Excel%20File)
+    * [Adding Email Details Manually](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group/Creating%20a%20Target%20Email%20Group/Adding%20Email%20Details%20Manually)
+    * [Adding Registry With Ldap](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Managing%20The%20Target%20Email%20Group/Creating%20a%20Target%20Email%20Group/Adding%20Registry%20With%20Ldap)
 
 
