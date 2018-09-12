@@ -55,3 +55,4 @@
     * [Sending Report](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20The%20Training/Sending%20Report)
     * [User Compare](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20The%20Training/User%20Compare)
     * [Exam](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20The%20Training/Exam)
+  * [User KPI's-Transcript](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/User%20KPI's-Transcript)
