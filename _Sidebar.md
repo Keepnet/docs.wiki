@@ -56,3 +56,5 @@
     * [User Compare](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20The%20Training/User%20Compare)
     * [Exam](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/Reporting%20The%20Training/Exam)
   * [User KPI's-Transcript](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Awareness%20Educator/User%20KPI's-Transcript)
+* [Phishing Incident Responder](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder)
+  * [Privacy and Security](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Privacy%20and%20Security)
