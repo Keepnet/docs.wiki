@@ -65,3 +65,5 @@
   * [Phishing Reporter Add-in](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Phishing%20Reporter%20Add-in)
     * [Compatibility](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Phishing%20Reporter%20Add-in/Compatibility)
     * [How Does Add-in Work](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Phishing%20Reporter%20Add-in/How%20Does%20Add-in%20Work)
+    * [Logging Mechanizm](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Phishing%20Reporter%20Add-in/Logging%20Mechanism)
+    * [Minimum Computer Specifications](https://github.com/Keepnet/docs/tree/master/Technical%20Guide/Phishing%20Incident%20Responder/Phishing%20Reporter%20Add-in/Minimum%20Computer%20Specifications)
